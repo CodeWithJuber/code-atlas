@@ -1,0 +1,69 @@
+{
+  "name": "@codewithjuber/code-atlas",
+  "version": "0.1.0",
+  "description": "A code graph built with regular expressions, no parser and no dependencies: where a symbol is defined and used, and the blast radius of a file or symbol (which files and symbols depend on it, hop by hop) before you edit it. A command line and a library.",
+  "keywords": [
+    "code-graph",
+    "call-graph",
+    "impact-analysis",
+    "blast-radius",
+    "symbols",
+    "static-analysis",
+    "refactoring",
+    "cli",
+    "zero-dependency"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./src/atlas.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "code-atlas": "bin.js"
+  },
+  "files": [
+    ".claude-plugin/plugin.json",
+    "bin.js",
+    "brand.json",
+    "skills/code-atlas/SKILL.md",
+    "src/atlas.js",
+    "src/brand.js",
+    "src/cli/args.js",
+    "src/cli/atlas.js",
+    "src/cli/help_render.js",
+    "src/command_help.js",
+    "src/commands.js",
+    "src/commands_atlas.js",
+    "src/extract.js",
+    "src/fmt.js",
+    "src/jsonc.js",
+    "src/math.js",
+    "src/posix_path.js",
+    "src/scope.js",
+    "src/util.js"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/atlas_cli.test.js test/atlas_relations.test.js test/atlas_stat_cache.test.js test/scope.test.js test/util.test.js"
+  },
+  "author": "CodeWithJuber",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodeWithJuber/code-atlas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodeWithJuber/code-atlas/issues"
+  },
+  "homepage": "https://github.com/CodeWithJuber/code-atlas#readme",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "forgekit": {
+    "commit": "ac976a67559bd8fa1df297cd133135462f857c40",
+    "treeHash": "8af8b558a263123b3ee99d03689595a81fb402ea34356d146b52af1a45891602"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "brand": "Code Atlas",
+  "cli": "code-atlas",
+  "pkg": "@codewithjuber/code-atlas",
+  "home": "~/.code-atlas",
+  "solo": "atlas"
+}

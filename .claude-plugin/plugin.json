@@ -1,0 +1,22 @@
+{
+  "name": "code-atlas",
+  "version": "0.1.0",
+  "description": "A code graph built with regular expressions, no parser and no dependencies: where a symbol is defined and used, and the blast radius of a file or symbol (which files and symbols depend on it, hop by hop) before you edit it. A command line and a library.",
+  "author": {
+    "name": "CodeWithJuber"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/CodeWithJuber/code-atlas",
+  "homepage": "https://github.com/CodeWithJuber/code-atlas#readme",
+  "keywords": [
+    "code-graph",
+    "call-graph",
+    "impact-analysis",
+    "blast-radius",
+    "symbols",
+    "static-analysis",
+    "refactoring",
+    "cli",
+    "zero-dependency"
+  ]
+}
